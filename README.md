@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><b> When Ads Become Profiles: Uncovering the Invisible Risk of <br> Web Advertising at Scale with LLMs </b></h1>
+  <h1><b> When Ads Become Profiles: Uncovering the Invisible Risk of Web Advertising at Scale with LLMs </b></h1>
 </div>
 
 <div align="center">
